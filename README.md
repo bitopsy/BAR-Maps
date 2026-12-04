@@ -16,6 +16,8 @@ Each map has a `.md` documentation file, a `.sd7` archive, and a preview/minimap
 | BLOCKLAND | [minecraft_blockland_overworld_v2.md](./BLOCKLAND/minecraft_blockland_overworld_v2.md) | ![preview](./BLOCKLAND/minecraft_blockland_overworld_v2_minimap.png) | [minecraft_blockland_overworld_v2.sd7](./BLOCKLAND/minecraft_blockland_overworld_v2.sd7) | 16 x 16 map units  (8,192 x 8,192 elmos) |
 | cosmic_spaceship_v1 | [SPACESHIP/cosmic_spaceship_v1.md](./SPACESHIP/cosmic_spaceship_v1.md) | ![preview](./SPACESHIP/SPACESHIP-MINIMAP.png) | [cosmic_spaceship_v1.sd7](./SPACESHIP/cosmic_spaceship_v1.sd7) | 10 x 10 map units  (5,120 x 5,120 elmos) |
 | chess_classical_v1 | [chess_classical_v1.md](./CHESS/chess_classical_v1.md) | ![preview](./CHESS/chess-minimap.png) | [chess_classical_v1.sd7](./CHESS/chess_classical_v1.sd7) | 10 x 10 map units  (5,120 x 5,120 elmos) |
+| Robot Arena FFA | [Robot_Arena_FFA.md](./Robot_Arena_FFA/Robot_Arena_FFA.md) | ![preview](./Robot_Arena_FFA/robot_arena_ffa_minimap.png) | [Robot_Arena_FFA.sd7](./Robot_Arena_FFA/Robot_Arena_FFA.sd7) | 10 x 10 map units  (5,120 x 5,120 elmos) |
+| LLM Arena | [LLM_Arena_6.md](./LLM_Arena/LLM_Arena_6.md) | ![preview](./LLM_Arena/llm_arena_6_minimap.png) | [LLM_Arena_6.sd7](./LLM_Arena/LLM_Arena_6.sd7) | 12 x 12 map units  (6,144 x 6,144 elmos) |
 - `USA/` - usa map files
 - `yin-yang/` - yin-yang map files
 - `BLOCKLAND/` - BLOCKLAND map files
